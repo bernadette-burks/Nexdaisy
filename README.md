@@ -5,12 +5,15 @@ Online governance "daisy chain" that tracks biased data from source to model. St
 
 #
 
-### Required Technologies
-
-#
+### Required Technologies  
+Python 3.11+
+# 
 
 ### Packages
-
+```
+streamlit==1.45.1  
+requests>=2.32,<3  
+```
 #
 
 ### Installation
@@ -21,7 +24,7 @@ Access https://nexdaisy.streamlit.app/ and wake up the app to use a fully-deploy
 
 ## Option 2: Run Locally
 
-Use Python 3.11 or newer. From the Nexdaisy folder, run these commands:
+From the Nexdaisy folder, run these commands:
 
     python -m pip install -r requirements.txt
     python store.py --demo
