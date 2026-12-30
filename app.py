@@ -280,7 +280,7 @@ def portal():
     catalog_view(rows, ratings)
 
 # Main entry point for the Streamlit app
-st.set_page_config(page_title="Nexdaisy | Data lineage", page_icon="✿", layout="wide")
+st.set_page_config(page_title="Nexdaisy | Data You Can Trace", page_icon=":cherry_blossom:", layout="wide")
 st.html(Path(__file__).with_name("style.css"))
 initialize()
 if not st.session_state.get("email"):
