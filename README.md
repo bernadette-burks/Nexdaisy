@@ -13,12 +13,8 @@ requests>=2.32,<3
 ```
 
 ## Installation
-
-### Option 1: Access via Streamlit (Recommended)  
-
-Access https://nexdaisy.streamlit.app/ and wake up the app to use a fully-deployed prototype.
-
-### Option 2: Run Locally
+///////
+### Step 1: Run Locally to Configure Test Session
 
 From the Nexdaisy folder, run these commands:
 
@@ -32,11 +28,15 @@ Open http://127.0.0.1:8501 and sign in with the demo credentials printed in the 
 
 Use a password with at least 12 characters. Accounts and ratings persist in nexdaisy.sqlite3. Set NEXDAISY_DB to choose another database file. The six demo datasets and their organizations, contacts, source links, dates, and ratings context are for educational purposes, only.
 
-## Connect an API
+### Step 2: Connect an API
 
 Set NEXDAISY_API_URL before starting Streamlit. For bearer authentication, set NEXDAISY_API_TOKEN and use HTTPS. Credentials stay in the server process environment. The portal requests updated catalog data every nine seconds and retains each session's last successful snapshot if a request fails.
 
 The endpoint must return a JSON object with a datasets array. Each dataset needs string fields named id, name, industry, organization, creator, status, model, contact, source_url, updated_at, version, and description, plus a checkpoints array. Dataset status accepts Verified, In review, or Flagged. Checkpoint status accepts Completed, Pending, or Blocked. Each checkpoint needs stage, actor, status, note, and timestamp fields. Timestamps must include a timezone. Pending and blocked checkpoint timestamps may be empty. Use stable IDs to preserve ratings across refreshes.
+
+### Step 3: Access platform at https://nexdaisy.streamlit.app/  
+
+///////
 
 ## Deployment Notes
 
