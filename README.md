@@ -1,28 +1,24 @@
 # Nexdaisy 🌼🔗
 
-### About  
+## About  
 Online governance "daisy chain" that tracks biased data from source to model. Star rating system allows registered users to rate the integrity of datasets and filter various pathways through the data pipeline/chain of custody. Built for Streamlit using Python with SQLite storage. Users can inspect provenance and submit one five-star integrity rating per dataset. Each user's updated rating replaces their previous one, and the catalog shows the aggregate.
 
-#
-
-### Required Technologies  
+## Required Technologies  
 Python 3.11+
-# 
 
-### Packages
+## Packages
 ```
 streamlit==1.45.1  
 requests>=2.32,<3  
 ```
-#
 
-### Installation
+## Installation
 
-## Option 1: Access via Streamlit (Recommended)  
+### Option 1: Access via Streamlit (Recommended)  
 
 Access https://nexdaisy.streamlit.app/ and wake up the app to use a fully-deployed prototype.
 
-## Option 2: Run Locally
+### Option 2: Run Locally
 
 From the Nexdaisy folder, run these commands:
 
