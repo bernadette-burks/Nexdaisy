@@ -1,0 +1,320 @@
+/* File: style.css
+ * Program: Nexdaisy data lineage portal
+ * Author: Bernadette Burks via Codex
+ * Created: 12-27-2026
+ * Description: Streamlit app for exploring dataset provenance, integrity ratings, and checkpoints from source to model.
+ */
+
+.stApp {
+    color: #182e30;
+}
+
+[data-testid="stAppHeader"] {
+    background: transparent;
+}
+
+[data-testid="stToolbar"] {
+    visibility: hidden;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 1320px;
+    padding: 3rem clamp(1rem, 4vw, 4rem);
+}
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #dce7e5;
+}
+
+[data-testid="stSidebarContent"] {
+    padding-top: 2.2rem;
+}
+
+.brand {
+    color: #123c38;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.brand span {
+    display: grid;
+    place-items: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: .65rem;
+    background: #0f574c;
+    color: #eafff2;
+    font-size: 1.5rem;
+    letter-spacing: 0;
+}
+
+.brand-sub {
+    margin: .7rem 0 0;
+    color: #546b67;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .11em;
+}
+
+.account {
+    overflow-wrap: anywhere;
+    font-weight: 650;
+    margin-bottom: .35rem;
+}
+
+.hero {
+    background: linear-gradient(112deg, #103631, #124e42);
+    border-radius: 1.2rem;
+    color: #f7fffb;
+    padding: clamp(1.5rem, 4vw, 3.2rem);
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3.75rem);
+    letter-spacing: -.05em;
+    line-height: 1.05;
+    padding: .55rem 0 .8rem;
+}
+
+.hero p {
+    color: #d2ebe4;
+    margin: 0;
+    max-width: 38rem;
+}
+
+.hero-mark {
+    color: #a6e8c4;
+    opacity: .13;
+    font-size: clamp(10rem, 24vw, 23rem);
+    line-height: .85;
+    position: absolute;
+    right: 3%;
+    top: -12%;
+    z-index: -1;
+}
+
+.eyebrow {
+    color: #a7e5c6;
+    font-size: .78rem;
+    font-weight: 750;
+    letter-spacing: .15em;
+}
+
+.signin {
+    padding-top: clamp(2rem, 12vh, 7rem);
+}
+
+.signin h1 {
+    color: #123c38;
+    font-size: clamp(2.2rem, 4vw, 3.8rem);
+    letter-spacing: -.055em;
+    line-height: 1.05;
+    margin-top: 1rem;
+}
+
+.signin p {
+    color: #506562;
+}
+
+.feed {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    font-size: .875rem;
+    font-weight: 700;
+    color: #225748;
+}
+
+.feed-time {
+    font-weight: 500;
+    color: #58716c;
+    margin-left: .35rem;
+}
+
+.pulse {
+    width: .55rem;
+    height: .55rem;
+    border-radius: 50%;
+    background: #269364;
+}
+
+.pulse.stale {
+    background: #b25a1c;
+}
+
+.metric {
+    background: #fff;
+    border: 1px solid #dce8e4;
+    border-radius: .9rem;
+    padding: 1rem 1.15rem;
+    min-height: 6.5rem;
+}
+
+.metric span {
+    display: block;
+    color: #4d6963;
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+.metric strong {
+    display: block;
+    color: #123c38;
+    font-size: 1.9rem;
+    letter-spacing: -.045em;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]>div {
+    border-radius: .9rem;
+}
+
+.table-label {
+    color: #536c67;
+    font-weight: 700;
+    font-size: .875rem;
+}
+
+.row-line {
+    height: 1px;
+    background: #e6eeeb;
+}
+
+.dataset {
+    display: grid;
+    color: #1a3734;
+}
+
+.dataset small,
+.checkpoint small {
+    color: #526c67;
+    font-size: .82rem;
+}
+
+.cell {
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+}
+
+.star {
+    color: #986115;
+}
+
+.badge {
+    display: inline-block;
+    border-radius: .45rem;
+    padding: .2rem .55rem;
+    font-size: .875rem;
+    font-weight: 700;
+}
+
+.good {
+    background: #e0f3e9;
+    color: #15573d;
+}
+
+.review {
+    background: #fff1d7;
+    color: #794907;
+}
+
+.flag {
+    background: #fbe8e5;
+    color: #8d352b;
+}
+
+.description,
+.checkpoint p {
+    color: #3e5a55;
+    margin: 0;
+}
+
+.checkpoint {
+    display: grid;
+    grid-template-columns: .8rem 1fr;
+    gap: .85rem;
+    border-bottom: 1px solid #e6eeeb;
+    padding: .4rem 0 .8rem;
+}
+
+.point {
+    height: .7rem;
+    width: .7rem;
+    border-radius: 50%;
+    border: 2px solid #839892;
+    margin-top: .4rem;
+}
+
+.completed .point {
+    border-color: #278763;
+    background: #278763;
+}
+
+.blocked .point {
+    border-color: #a44437;
+    background: #a44437;
+}
+
+.point-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .25rem .8rem;
+}
+
+.point-title span {
+    font-size: .875rem;
+    color: #465f5a;
+}
+
+.checkpoint p {
+    margin-top: .35rem;
+    font-size: .9rem;
+}
+
+.detail {
+    display: grid;
+    gap: .1rem;
+    overflow-wrap: anywhere;
+}
+
+.detail span {
+    color: #536c67;
+    font-size: .875rem;
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 3.5rem;
+    }
+
+    [data-testid="stHorizontalBlock"]:has(.table-label) {
+        display: none;
+    }
+
+    [data-testid="stHorizontalBlock"]:has(.dataset) {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    [data-testid="stHorizontalBlock"]:has(.dataset)>[data-testid="stColumn"] {
+        width: 100%;
+        min-width: 0;
+    }
+
+    [data-testid="stHorizontalBlock"]:has(.dataset)>[data-testid="stColumn"]:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .hero p {
+        max-width: 26ch;
+    }
+}
